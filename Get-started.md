@@ -2,7 +2,7 @@ You can get Fusion FreeACS server up and running in almost no time! Huge improve
 
 Chapter 4 in this document says the following, which will do 90% of installation:
 
-    cd ~ && wget http://freeacs.com/download/install-or-update-freeacs-ubuntu.sh
+    cd ~ && wget https://github.com/freeacs/freeacs/blob/master/readme/install-or-update-freeacs-ubuntu.sh
     chmod 755 install-or-update-freeacs-ubuntu.sh && sudo ./install-or-update-freeacs-ubuntu.sh 
 
 Read on in chapter 4 to complete the remaining 10% of the installation. 
