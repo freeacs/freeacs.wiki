@@ -1,0 +1,1 @@
+[Frequently asked questions](https://github.com/freeacs/freeacs/blob/master/readme/faq.pdf)
