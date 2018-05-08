@@ -1,4 +1,4 @@
-You can get Fusion FreeACS server up and running in almost no time! Huge improvements has been made to the installation procedure, so you can do the installation in 5-30 minutes!! For this to work, you should have Ubuntu 14.04 server with root access. Then proceed to download the installation document.
+You can get Fusion FreeACS server up and running in almost no time! Huge improvements has been made to the installation procedure, so you can do the installation in 5-30 minutes!! For this to work, you should have Ubuntu 14.04 server with root access. Then proceed to download the [installation document](https://github.com/freeacs/freeacs/blob/master/readme/Fusion%20Installation.pdf).
 
 Chapter 4 in this document says the following, which will do 90% of installation:
 
