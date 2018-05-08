@@ -6,3 +6,5 @@ Chapter 4 in this document says the following, which will do 90% of installation
     chmod 755 install-or-update-freeacs-ubuntu.sh && sudo ./install-or-update-freeacs-ubuntu.sh 
 
 Read on in chapter 4 to complete the remaining 10% of the installation. 
+
+(editors note: this history document is copied from freeacs.com and the text is written by the original maintainer @mortensimon)
