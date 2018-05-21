@@ -1,4 +1,3 @@
-# History
 In the beginning (2004-2005) there was a company called Owera. It made Analog Telephony Adapters (ATA) and sold some of them to Telenor. Soon Telenor discovered that they need a provisioning system for their many thousands of ATAs. Owera built a system which they called xAPS (extendable Auto Provisioning System). This system supported a means to deliver a configuration every time the device connected to xAPS. The protocol of delivery was HTTP/XML, but it was not any standard yet developed at this time.
 
 Around 2005, TR-069 provisioning protocol (CWMP) was defined by a group called DSL Forum and Owera decided to develop their own server. Early in 2007, the new server was still not finished, and I (Morten Simonsen) joined the company. The old team left Owera and I started more or less from scratch. During a few hectic months a functional server was delivered to Telenor in the fall of 2007.
