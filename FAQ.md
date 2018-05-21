@@ -1,5 +1,3 @@
-# FAQ
-
 **FreeACS now offers a forum: [http://freeacs.freeforums.org/](http://freeacs.freeforums.org/)**
 
 **Latest updates:**  
