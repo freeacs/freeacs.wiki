@@ -1,4 +1,4 @@
-Default configuration in each service is defined like this:
+Default configuration for datasources in each service is defined like this:
 
 application.properties:
 ```
