@@ -1,4 +1,4 @@
-Default configuration for datasources in each service is defined like this:
+Default configuration for datasources in each service is defined like this (for freeacs-2.0.0-RC10 or older):
 
 application.properties:
 ```
@@ -30,3 +30,5 @@ xaps.datasource.driverClassName=com.mysql.jdbc.Driver
 xaps.datasource.username=l33tuser
 xaps.datasource.password=haxxorPassword
 ```
+
+for newer artifacts the xaps prefix is changed to main. And the default username and password and database is acs.
