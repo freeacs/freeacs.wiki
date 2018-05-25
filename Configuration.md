@@ -1,34 +1,30 @@
-Default configuration for datasources in each service is defined like this (for freeacs-2.0.0-RC10 or older):
+Default configuration for datasources in each service is defined inside the jar file like this:
 
-application.properties:
 ```
 # --- Main Database ---
-xaps.datasource.jdbcUrl=jdbc:mysql://localhost:3306/xaps
-xaps.datasource.driverClassName=com.mysql.jdbc.Driver
-xaps.datasource.username=xaps
-xaps.datasource.password=xaps
-xaps.datasource.maximum-pool-size=20
-xaps.datasource.poolName=xapsPool
+main.datasource.jdbcUrl=jdbc:mysql://localhost:3306/acs
+main.datasource.driverClassName=com.mysql.jdbc.Driver
+main.datasource.username=acs
+main.datasource.password=acs
+main.datasource.maximum-pool-size=20
+main.datasource.poolName=mainPool
 
 # --- Syslog Database ---
-syslog.datasource.jdbcUrl=jdbc:mysql://localhost:3306/xaps
+syslog.datasource.jdbcUrl=jdbc:mysql://localhost:3306/acs
 syslog.datasource.driverClassName=com.mysql.jdbc.Driver
-syslog.datasource.username=xaps
-syslog.datasource.password=xaps
+syslog.datasource.username=acs
+syslog.datasource.password=acs
 syslog.datasource.maximum-pool-size=20
-syslog.datasource.poolName=syslogPool
+syslog.datasource.poolName=mainPool
 ```
 
-If this is to be changed, one must update application-config.properties with the desired parameters to override.
+Uncomment and change properties in application-config.properties to suit your environment.
 
 Example for how you could set a different jdbcUrl and user/pass for the main database:
 
 application-config.properties:
 ```
-xaps.datasource.jdbcUrl=jdbc:mysql://123.4.3.3:3306/ourFreeacsDb
-xaps.datasource.driverClassName=com.mysql.jdbc.Driver
-xaps.datasource.username=l33tuser
-xaps.datasource.password=haxxorPassword
+main.datasource.jdbcUrl=jdbc:mysql://123.4.3.3:3306/ourFreeacsDb
+main.datasource.username=l33tuser
+main.datasource.password=haxxorPassword
 ```
-
-for newer artifacts the xaps prefix is changed to main. And the default username and password and database is acs.
