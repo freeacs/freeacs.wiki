@@ -3,9 +3,9 @@
 You can easily download all the services in the Freeacs stack. 
 Change into a directory, lets say /tmp, then run:
 
-```wget -O - https://github.com/freeacs/freeacs/releases/download/freeacs-2.0.0-RC11/download-freeacs.sh | bash```
+```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && ./install.sh;```
 
-From there on the rest is about going into each of the newly created folders and follow the READMEs.
+If you are running Ubuntu 16.04 (tested) and have enough ram, all six services should now be running, if everyhing went ok.
 
 ### Introduction
 
