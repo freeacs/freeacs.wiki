@@ -7,7 +7,7 @@ Change into a directory, lets say /tmp, then run:
 
 If you are running Ubuntu 16.04 (tested) and have enough ram, all six services should now be running, if everyhing went ok.
 
-Even better, use docker, which doesnt care where you are running.
+Even better, use **docker**, which doesnt care where you are running.
 
 First install docker, then docker-compose and then:
 
