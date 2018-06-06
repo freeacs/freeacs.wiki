@@ -9,7 +9,7 @@ If you are running Ubuntu 16.04 (tested) and have enough ram, all six services s
 
 Even better, use **docker**, which doesnt care where you are running.
 
-First install docker, then docker-compose and then:
+First install docker ([link](https://docs.docker.com/install/)), then docker-compose ([link](https://docs.docker.com/compose/install/)) and then:
 
 ```
 wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml
