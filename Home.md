@@ -7,6 +7,16 @@ Change into a directory, lets say /tmp, then run:
 
 If you are running Ubuntu 16.04 (tested) and have enough ram, all six services should now be running, if everyhing went ok.
 
+Even better, use docker, which doesnt care where you are running.
+
+First install docker, then docker-compose and then:
+
+```
+wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml
+docker-compose up -d
+```
+A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
+
 ### Introduction
 
 Fusion Free ACS is the most complete TR-069 ACS available for free under the MIT License. You can download and install it, or contribute to the project!
