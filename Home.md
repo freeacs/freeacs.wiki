@@ -17,6 +17,18 @@ docker-compose up -d
 ```
 A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
 
+To restart docker-compose:
+
+```docker-compose restart```
+
+To recreate all containers:
+
+``` docker-compose up --force-recreate -d ```
+
+Check logs:
+
+```docker-compose logs -f```
+
 ### Introduction
 
 Fusion Free ACS is the most complete TR-069 ACS available for free under the MIT License. You can download and install it, or contribute to the project!
