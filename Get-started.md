@@ -4,7 +4,7 @@ Visit the release page https://github.com/freeacs/freeacs/releases to download t
 
 # Install script
 
-You can also download AND install all the binaries with a one liner. Change into a directory, lets say /tmp, then run:
+You can download and install all the binaries with a one liner. Change into a directory, lets say /tmp, then run:
 
 ```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && ./install.sh;```
 
