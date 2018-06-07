@@ -1,33 +1,4 @@
-### Get started right away:
-
-You can easily download all the services in the Freeacs stack. 
-Change into a directory, lets say /tmp, then run:
-
-```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && ./install.sh;```
-
-If you are running Ubuntu 16.04 (tested) and have enough ram, all six services should now be running, if everyhing went ok.
-
-Even better, use **docker**, which doesnt care where you are running.
-
-First install docker ([link](https://docs.docker.com/install/)), then docker-compose ([link](https://docs.docker.com/compose/install/)) and then:
-
-```
-wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml
-docker-compose up -d
-```
-A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
-
-To restart docker-compose:
-
-```docker-compose restart```
-
-To recreate all containers:
-
-``` docker-compose up --force-recreate -d ```
-
-Check logs:
-
-```docker-compose logs -f```
+### [Get started](https://github.com/freeacs/freeacs/wiki/Get-started)
 
 ### Introduction
 
