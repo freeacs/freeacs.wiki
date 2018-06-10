@@ -1,6 +1,6 @@
 Mostly the same process as with Ubuntu, but a different script and it works differently. 
 
-NOTE! The script below will nuke any existing mysql database each time it is run.
+NOTE! The script will remove any existing mysql server install prior. It will prompt before running.
 
 ```
 wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install_centos.sh -v -O install_centos.sh && chmod +x install_centos.sh && sudo ./install_centos.sh;
