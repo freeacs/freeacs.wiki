@@ -10,7 +10,7 @@ You can download and install all the binaries with a one liner. Change into a di
 
 The above script is tested on Ubuntu 16.04.
 
-To install on CentOS see [Installation on CentOS](https://github.com/freeacs/freeacs/wiki/Install-on-CentOS)
+To install on CentOS see [Install on CentOS](https://github.com/freeacs/freeacs/wiki/Install-on-CentOS)
 
 # Docker compose
 
