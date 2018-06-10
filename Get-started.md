@@ -6,7 +6,7 @@ Visit the release page https://github.com/freeacs/freeacs/releases to download t
 
 You can download and install all the binaries with a one liner. Change into a directory, lets say /tmp, then run:
 
-```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && ./install.sh;```
+```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && sudo ./install.sh;```
 
 The above script is tested on Ubuntu 16.04.
 
