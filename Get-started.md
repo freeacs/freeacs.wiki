@@ -26,15 +26,15 @@ A directory conf will popup in the directory you downloaded and ran docker-compo
 
 To start/restart docker-compose:
 
-```docker-compose restart```
+```docker-compose -p freeacs restart```
 
 To recreate and start all containers:
 
-``` docker-compose up --force-recreate -d ```
+``` docker-compose -p freeacs up --force-recreate -d ```
 
 Check logs:
 
-```docker-compose logs -f```
+```docker-compose -p freeacs logs -f```
 
 # More information
 
