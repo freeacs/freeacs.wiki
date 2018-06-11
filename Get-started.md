@@ -18,10 +18,8 @@ Even better, use **docker**, which doesnt care where you are running.
 
 First install docker ([link](https://docs.docker.com/install/)), then docker-compose ([link](https://docs.docker.com/compose/install/)) and then:
 
-```
-wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml
-docker-compose -p freeacs up -d
-```
+```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml && docker-compose -p freeacs up -d```
+
 A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
 
 To start/restart docker-compose:
