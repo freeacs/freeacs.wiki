@@ -18,21 +18,27 @@ Even better, use **docker**, which doesnt care where you are running.
 
 First install docker ([link](https://docs.docker.com/install/)), then docker-compose ([link](https://docs.docker.com/compose/install/)) and then:
 
-```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml && docker-compose -p freeacs up -d```
+```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml && wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/.env && docker-compose -p freeacs up -d```
+
+If you are in different timezone than CEST or Europe/Oslo, you need to update .env file with correct timezone.
 
 A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
 
+To update docker containers (built regularly):
+
+```docker-compose -p freeacs pull```
+
 To start/restart docker-compose:
 
-```docker-compose -p freeacs restart```
-
-To recreate and start all containers:
-
-``` docker-compose -p freeacs up --force-recreate -d ```
+```docker-compose -p freeacs down && docker-compose -p freeacs up -d```
 
 Check logs:
 
 ```docker-compose -p freeacs logs -f```
+
+Check logs for tr069:
+
+```docker-compose -p freeacs logs -f tr069```
 
 # More information
 
