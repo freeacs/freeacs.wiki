@@ -26,11 +26,15 @@ A directory conf will popup in the directory you downloaded and ran docker-compo
 
 To update docker containers (built regularly):
 
-```docker-compose -p freeacs pull```
+```docker-compose -p freeacs pull && docker-compose -p freeacs down && docker-compose -p freeacs up -d```
 
 To start/restart docker-compose:
 
-```docker-compose -p freeacs down && docker-compose -p freeacs up -d```
+```docker-compose -p freeacs restart```
+
+To start/restart specific service
+
+```docker-compose -p freeacs restart web```
 
 Check logs:
 
