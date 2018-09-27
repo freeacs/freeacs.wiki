@@ -1,5 +1,5 @@
 # Currrently not supported
-Building rpm files is not supported on all distros. Currently working on modifying the install script for centos to convert deb files to rpm via alien. But until that is done, script and instructions below will not work.
+### Building rpm files is not supported on all distros. Currently working on modifying the install script for centos to convert deb files to rpm via alien. But until that is done, script and instructions below will not work.
 
 Mostly the same process as with Ubuntu, but a different script and it works differently. 
 
