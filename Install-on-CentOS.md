@@ -1,6 +1,3 @@
-# Note:
-### Building rpm files is not supported on all distros. Script has been updated to convert deb to rpm files. Please report bugs with the script below.
-
 Mostly the same process as with Ubuntu, but a different script and it works differently. 
 
 NOTE! The script will remove any existing mysql server install prior. It will prompt before running.
