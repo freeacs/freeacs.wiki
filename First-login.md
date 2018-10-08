@@ -4,6 +4,6 @@ At the moment master is currently coded to generate a unique random password for
 
 Please check logs for web with docker logs freeacs_web_1 And find your auto generated admin password there. 
 
-If deploying manually:
+If deploying manually or with script:
 
 The default admin password for Freeacs Web is `freeacs`
