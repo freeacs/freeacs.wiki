@@ -16,6 +16,8 @@ To install on CentOS see [Install on CentOS](https://github.com/freeacs/freeacs/
 
 Even better, use **docker**, which doesnt care where you are running.
 
+**However**, please note that by using docker you are running bleeding edge version of the stack, straight from master. You could run specific versions of docker images, but if you are using the script below, it will automatically use latest version tags of all services in docker hub.
+
 First install docker ([link](https://docs.docker.com/install/)), then docker-compose ([link](https://docs.docker.com/compose/install/)) and then:
 
 ```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/docker-compose.yml && wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/.env && docker-compose -p freeacs up -d```
