@@ -24,6 +24,8 @@ First install docker ([link](https://docs.docker.com/install/)), then docker-com
 
 If you are in different timezone than CEST or Europe/Oslo, you need to update .env file with correct timezone.
 
+Be patient. The mysql container can take a considerable amount of time to bootup completely. Until then many services might restart and produce lots of error messages in the logs.
+
 A directory conf will popup in the directory you downloaded and ran docker-compose up. In this directory you can for ex under conf/web place a file called application-config.properties, which can contain overrides for properties within the web app. The file will be picked up by restart of the docker container(s).
 
 To update docker containers (built regularly):
