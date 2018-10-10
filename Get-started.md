@@ -2,7 +2,7 @@ Freeacs has been redesigned to be more easily deployable.
 
 Visit the release page https://github.com/freeacs/freeacs/releases/latest to download the latest deployable binaries. 
 
-I havent got to update all the docs yet but the url the devices need to have set for management is now http[s]://<host>:<port>/tr069/prov . Before it had to be http[s]://<host>:<port>/tr069/ always with a slash at the end or something else. 
+I havent got to update all the docs yet but the url the devices need to have set for management is now `http[s]://<host>:<port>/tr069/prov` . Before it had to be `http[s]://<host>:<port>/tr069/` always with a slash at the end or something else otherwise the unit would receive a 302 redirect. No more:)
 
 # Install script
 
