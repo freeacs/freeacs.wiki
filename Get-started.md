@@ -2,6 +2,8 @@ Freeacs has been redesigned to be more easily deployable.
 
 Visit the release page https://github.com/freeacs/freeacs/releases/latest to download the latest deployable binaries. 
 
+I havent got to update all the docs yet but the url the devices need to have set for management is now http[s]://<host>:<port>/tr069/prov . Before it had to be http[s]://<host>:<port>/tr069/ always with a slash at the end or something else. 
+
 # Install script
 
 You can download and install all the binaries with a one liner. Change into a directory, lets say /tmp, then run:
