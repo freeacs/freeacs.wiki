@@ -32,7 +32,7 @@ If you are in different timezone than CEST or Europe/Oslo, you need to update .e
 
 Be patient. The mysql container can take a considerable amount of time to bootup completely. Until then many services might restart and produce lots of error messages in the logs.
 
-If you need to customize settings create a conf directory in the directory you downloaded and ran docker-compose up. Create folders inside this for ex web or tr069. In these directories you can for ex under conf/tr069 place a file called application-config.conf. Copy the default contents for application.conf found in github repo for tr069 and eventually edit it. The file will only be picked up by recreating the container. 
+If you need to customize settings create a conf directory in the directory you downloaded and ran docker-compose up. Create folders inside this for ex web or tr069. In these directories you can for ex under conf/tr069 place a file called application-config.conf. Copy the default contents for application.conf found in github repo for tr069, copy it into the file mentioned above and eventually edit it. The file will only be picked up by recreating the container. 
 
 To update docker containers (built regularly):
 
