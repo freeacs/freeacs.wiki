@@ -10,6 +10,10 @@ You can download and install all the binaries with a one liner. Change into a di
 
 ```wget https://raw.githubusercontent.com/freeacs/freeacs/master/scripts/install.sh -v -O install.sh && chmod +x install.sh && sudo ./install.sh;```
 
+Note: if ubuntu doesnt find openjdk-8-jre-headless, add `unviverse` to /etc/apt/sources.list like so:
+`deb http://security.ubuntu.com/ubuntu bionic-security main universe`
+and do `sudo apt-get update`. Then rerun script
+
 The above script is tested on Ubuntu 16.04.
 
 To install on CentOS see [Install on CentOS](https://github.com/freeacs/freeacs/wiki/Install-on-CentOS)
