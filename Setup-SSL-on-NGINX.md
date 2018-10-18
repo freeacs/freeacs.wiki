@@ -39,8 +39,10 @@ With this we will obtain 2 very important files that are downloaded in:
 Remember or save the path of these files.
 For more information from other platforms:
 
+```
 CentOS / RHEL 7: https://certbot.eff.org/lets-encrypt/centosrhel7-nginx
 Ubunti 16.04: https://certbot.eff.org/lets-encrypt/ubuntuxenial-nginx
+```
 
 Before continuing, we will take for granted that you already have the FreeACS installed and working correctly to be able to proceed.
 NGINX
