@@ -1,4 +1,6 @@
-A small guide on how to enable SSL with a free domain.
+## A small guide on how to enable SSL with a free domain.
+
+Kudos to @penaivanalejandro for taking the time to wrap this up.
 
 In this example we will register a domain for free on https://www.freenom.com
 
