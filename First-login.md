@@ -1,1 +1,1 @@
-The default admin password for Freeacs Web is `freeacs`. This should be changed immediately for a production or live environment. The admin user is now created physically in the database for new installations.
+The default admin password for Freeacs Web is `freeacs`. This should be changed immediately for a production or live environment. The admin user is now created physically in the database for new installations. Old installations might have had the auto generated password feature which is now removed. If so check web logs.
